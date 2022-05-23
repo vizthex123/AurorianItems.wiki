@@ -1,3 +1,5 @@
+*Be sure to check out the new [Fandom wiki](https://raddev.fandom.com/wiki/Aurorian_Items)!*
+
 Welcome to the Aurorian Items wiki!
 
 This will be *super* basic, but oh well.
